@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0077b6,100:00f5ff&height=120&section=header&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Backend+Engineering+Student+%7C+Python+%7C+FastAPI+%7C+PostgreSQL;Building+REST+APIs%2C+LLM+Agents+%26+RAG+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Backend+%26+AI+Systems+%7C+Python+%7C+FastAPI+%7C+PostgreSQL;Building+LangGraph+Agents%2C+RAG+Pipelines+%26+Engineering+Tools)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,8 +15,8 @@
 </div>
 
 <p align="center">
-Backend-focused engineering student at DSCE (Electronics), building REST APIs and LLM agents.<br/>
-AWS Certified Cloud Practitioner, preparing for Solutions Architect Associate (SAA-C03) and working through DSA on LeetCode.
+I build backend systems and AI-powered tools, with a focus on Python, FastAPI, PostgreSQL and agentic workflows.<br/>
+Currently studying electronics at DSCE. AWS Certified Cloud Practitioner; preparing for Solutions Architect Associate (SAA-C03) and strengthening DSA through LeetCode.
 </p>
 
 ---
@@ -27,17 +27,21 @@ AWS Certified Cloud Practitioner, preparing for Solutions Architect Associate (S
 <tr>
 <td width="50%" valign="top">
 
-### [PageTrail](https://github.com/sxb05/Pagetrail)
+### [Pagetrail](https://github.com/sxb05/Pagetrail)
 ![Live](https://img.shields.io/badge/status-live_on_Render-46E3B7?style=flat-square)
 
-A **FastAPI + React + TypeScript** document-aware AI chat app with retrieval, web search, and long-term memory.
+A **FastAPI + React + TypeScript** AI workspace evolving into an **AI engineering-operations (AIOps) agent** for software projects. A central **LangGraph orchestrator** resolves the active context and routes requests to focused workflows instead of treating every request as generic chat.
 
-- Chat with uploaded PDF, DOCX, TXT and Markdown files using RAG
-- Persistent, user-specific conversations and long-term memory
-- Optional Tavily web search, powered by Google Gemini
-- Supabase PostgreSQL stores application data and document embeddings; embeddings are ranked with backend cosine similarity
+- Document-grounded RAG chat over uploaded PDF, DOCX, TXT and Markdown files, with Gemini embeddings stored in PostgreSQL/pgvector (3,072 dimensions)
+- Persistent conversations, long-term memory, user-scoped retrieval and optional Tavily web search
+- Context-aware operation across **Personal**, **Project** and **Project + linked Repository** scopes, backed by shared context resolution and backend authorization
+- Specialist, read-only GitHub workflows being built for **pull-request/code review**, **CI failure investigation** (Actions runs/logs) and **issue/bug triage**
+- Structured findings plus tracked agent runs/events, making workflow execution and results inspectable
+- Planned next: human-approved remediation proposals, isolated validation/testing and PR preparation; the agent does not autonomously write to repositories
 
-`React` `TypeScript` `FastAPI` `LangGraph` `Gemini` `Supabase` `Tavily`
+The public demo currently represents the deployed document-aware workspace; the newer engineering-agent workflows are still being developed and are not all available in the demo.
+
+`React` `TypeScript` `TanStack Query` `FastAPI` `LangGraph` `Gemini` `PostgreSQL` `pgvector` `Supabase` `Tavily` `GitHub App`
 
 [**Try the live demo →**](https://pagetrail.onrender.com)
 
@@ -83,6 +87,7 @@ A **React + FastAPI** workspace that turns a question into a sourced, reviewed r
 
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
 
@@ -98,17 +103,16 @@ A **React + FastAPI** workspace that turns a question into a sourced, reviewed r
 ![Alembic](https://img.shields.io/badge/Alembic-6BA539?style=flat-square&logo=alembic&logoColor=white)
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger_UI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
 ---
 
-### DATABASES & CACHE — `learning · PostgreSQL focus`
+### DATABASES & CACHE — `PostgreSQL · pgvector focus`
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![psycopg](https://img.shields.io/badge/psycopg-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Chroma](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 ---
@@ -159,9 +163,9 @@ A **React + FastAPI** workspace that turns a question into a sourced, reviewed r
 ![Tavily](https://img.shields.io/badge/Tavily_Search-1C3C3C?style=flat-square&logoColor=white)
 ![Trafilatura](https://img.shields.io/badge/Trafilatura-scraping-4B8BBE?style=flat-square&logoColor=white)
 
-**Concepts practised:** multi-agent pipelines · tool-calling agents · RAG (chunking + vector search) · long-term agent memory · LLM-as-critic review loops
+**Concepts practised:** RAG (document parsing, chunking, embeddings and vector retrieval) · pgvector cosine-distance search · LangGraph orchestration and checkpoint persistence · context resolution across personal, project and repository scopes · read-only GitHub workflows · PR/CI/issue analysis · structured agent runs and events · tool-calling workflows · long-term agent memory · user-scoped authorization · Alembic-controlled migrations · session-aware frontend caching
 
-> Shipped a tool-calling LangChain agent, a multi-agent research system, and PageTrail, a deployed document-aware chat app with LangGraph + RAG. Next: wiring these AI features into production-grade backends.
+> Built and deployed Pagetrail's document-aware AI workspace, alongside a multi-agent research system and a tool-calling LangChain agent. Current focus: turning Pagetrail into a context-aware engineering-operations agent while improving backend reliability, database design, observability and deployment practices.
 
 ---
 
@@ -177,8 +181,10 @@ A **React + FastAPI** workspace that turns a question into a sourced, reviewed r
 ## `$ cat current-focus.txt`
 
 ```bash
-[LIVE]       PageTrail                           React + FastAPI + LangGraph + RAG + Supabase, live on Render
-[BUILDING]   Mini Task/Project Management API    FastAPI + PostgreSQL + JWT Auth + Docker
+[LIVE]       Pagetrail Document AI Workspace     React + FastAPI + RAG + PostgreSQL/pgvector, live on Render
+[BUILDING]   Engineering Operations Agent        LangGraph router + project/repository context + read-only PR/CI/issue workflows
+[PLANNED]    Agent Remediation & Validation      Human-approved patch proposals + isolated testing + PR preparation
+[BUILDING]   Backend Reliability                 FastAPI + PostgreSQL + SQLAlchemy + Alembic + testing
 [PLANNING]   Distributed URL Shortener           Redis Caching + Rate Limiting
 [SHIPPED]    Multi-Agent Research System         Tavily + Gemini + React, live on Render
 [SHIPPED]    LangChain AI Assistant              Gemini + Tavily + Weatherstack, live on Render
